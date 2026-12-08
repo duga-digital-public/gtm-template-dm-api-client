@@ -1,5 +1,5 @@
 homepage: "https://dugadigital.com"
 documentation: "https://github.com/duga-digital-public/gtm-template-dm-api-client#readme"
 versions:
-  - sha: a9464f605dd2e9b95379a7e5c38a5772fbd04239
+  - sha: 2b26cb12d49483c8e7602231cc13d525a7d47ba2
     changeNotes: Initial release.
